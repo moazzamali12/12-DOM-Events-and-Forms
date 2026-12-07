@@ -1,0 +1,380 @@
+
+* {
+  box-sizing: border-box; 
+  /* it is useful because after adding padding or other styling it does not diturb the overall size of the box. The overall size of the box/element includes padding and borders.This keeps the total size predictable.*/
+}
+
+html {
+  scroll-padding-top: 60px;
+}
+
+body { 
+   max-width: 80vw;
+   margin: 20px auto;
+   font-family: Arial, Helvetica, sans-serif;
+   
+}
+
+.btn {
+  padding: 0.5em 1.5em;
+  box-shadow: 1px 1px 3px #000000a8;
+  margin-right: 0.5em;
+  border: none;
+  border-radius: 0.4em;
+}
+
+#personal-info-sec, #preferences-sec, #skills-sec, #terms-sec {
+  margin-bottom: 15px;
+  padding: 15px;
+  border: 2px solid #310021;
+  border-radius: 5px;
+  box-shadow: 2px 2px 4px #31002142;
+}
+
+.top-nav {
+  position: sticky;
+  top: 15px;
+  background-color: rgb(255, 255, 255);
+  padding: 7px;
+  z-index: 1000;
+}
+
+.nav-link{
+  padding: 15px;
+}
+
+header {
+  position: relative;
+  min-height: 23vh;
+  margin-bottom: 10px;
+}
+
+header::before {
+  content: "";
+  display: block;
+  width: 98%;
+  height: 2px;
+  margin: 0 auto;
+  background-color: #310021;
+  border-radius: 2px;
+}
+
+h1 {
+  background: #31002136;
+  color: #310021;
+  padding: 10px;
+  border-radius: 5px;
+  text-align: center;
+  margin: 1px 0 1px 0;
+
+}
+
+.header-intro::first-letter {
+  font-weight: 700;
+  font-size: 1.3rem;
+}
+
+.header-intro::selection {
+  background-color: rgba(255, 1, 255, 0.567);
+}
+
+.header-botom-line {
+  width: 100%;
+  height: 2px;
+  background-color: #310021;
+  position: absolute;
+  bottom: 0;
+}
+
+/* ---------------Program Card ------------------- */
+.program-card {
+  position: relative;
+  background-color: #31002136;
+  padding: 15px;
+  border-radius: 5px;
+}
+
+.status-badge {
+  position: absolute;
+  right: 20px;
+  top: 15px;
+  background-color: #310021;
+  color: white;
+  padding: 5px 28px 5px 20px;
+  border-radius: 5px;
+}
+
+.green-dot {
+  position: absolute;
+  background-color: green;
+  border-radius: 8px;
+  right: 10px;
+  top: 7px;
+  width: 14px;
+  height: 14px;
+  z-index: 2;
+}
+
+.white-dot {
+  position: absolute;
+  background-color: rgb(255, 255, 255);
+  border-radius: 5px;
+  right: 13.5px;
+  top: 10.5px;
+  width: 7px;
+  height: 7px;
+  z-index: 3;
+}
+
+.tabs-section {
+  margin-top: 20px;
+  padding: 15px;
+  border: 2px solid #310021;
+  border-radius: 5px;
+  box-shadow: 2px 2px 4px #31002142;
+}
+
+.tab-buttons {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+  border-bottom: 2px solid #310021;
+  padding-bottom: 8px;
+}
+
+.tab-btn {
+  padding: 8px 16px;
+  border: 1px solid #310021;
+  background-color: #31002118;
+  color: #310021;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.tab-btn.active {
+  background-color: #310021;
+  color: white;
+}
+
+.tab-content {
+  padding: 10px;
+  background-color: #31002112;
+  border-radius: 5px;
+}
+
+/* -------------------- two column section -------------------*/
+
+.two-col-section {
+  background-color: #31002136;
+  width: 100%;
+  padding: 15px;
+  margin: 20px auto 0 auto;
+  border-radius: 5px;
+}
+
+.clear-fix::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+
+.col-box {
+  float: left;
+  width: 49%;
+  min-height: 120px;
+  padding: 10px;
+  border: 1px solid #310021;
+  border-radius: 5px;
+}
+
+.col-box + .col-box {
+  margin-left: 2%;
+}
+
+/*-----------------------Form Styling --------------------------*/
+label {
+  display: block;
+}
+
+input, textarea {
+  width: 40%;
+  max-width: 100%;
+  padding: 5px;
+  border: 1px solid #636363;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+input[type="range"] {
+  accent-color: #310021;
+}
+
+input[type="checkbox"], .checkbox-div label {
+  display: inline-block;
+  width: auto;
+}
+
+
+
+select {
+  width: 40%;
+  max-width: 100%;
+  padding: 5px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  accent-color: #310021;
+}
+
+#terms, label[for="terms"] {
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+input:focus {
+  border: 1px dotted #310021;
+}
+
+
+input:checked {
+  accent-color: #310021;
+}
+
+input:required:valid {
+  background-color: rgb(135, 191, 135);
+}
+
+input:required:invalid:not(:placeholder-shown):not([type="file"]) {
+  background-color: rgb(221, 164, 164);
+}
+
+#intro /* textarea styling */ {
+  display: block;
+  max-height: 100px;
+  overflow-y: auto;
+  resize: vertical;
+}
+
+.submit-btn {
+  background-color: #310021;
+  color: white;
+}
+
+.submit-btn:disabled {
+  background-color: #9e8a97;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+span[id$="-error"] {
+  color: #b00020;
+  font-size: 0.85rem;
+  display: inline-block;
+  margin-left: 8px;
+}
+/*------------------------------visibility Demo ----------------------------*/
+.visibility-demo {
+  position: relative;
+  background-color: #31002136;
+  height: 100px;
+  padding: 15px;
+  border-radius: 5px;
+  display: block;
+}
+
+.inline-block {
+  display: inline-block;
+  margin: 0 15px 0 0;
+  border: 1px solid #310021;
+}
+
+.box-1, .box-2 {
+  width: 50px;
+  height: 50px;
+  background-color: #310021;
+}
+
+.box-1 {
+  display: none;
+}
+
+.box-2 {
+  visibility: hidden;
+}
+/* display: none; will remove the element enitrely while visibility: hidden; will keep the space of the element while just visibly removing the item. when checking throug i can see there is no box under display none and there is a boxshape present for box-2. we can see the border of inline-block of box-2 while there is no border or box-1 left. Also I have Use DevTools to identify at least three box-model or positioning problems and fix them. but cant show here*/
+/*------------------------------Table Section ----------------------------*/
+
+table caption::before, table caption::after {
+  content: "▣";
+}
+
+.table-div {
+  overflow-x: auto;
+}
+
+table, th, td {
+  border: 1px solid #310021;
+}
+
+td, th {
+  padding: 10px;
+  text-align: center;
+}
+
+thead th {
+  background-color: #31002193;
+}
+
+tr:nth-child(even) {
+  background-color: #31002158;
+}
+
+tr:hover {
+  background-color: #a13b7f58;
+}
+
+table {
+  border-collapse: collapse;
+  margin: 0 auto;
+  width: 75%;
+  min-width: 60%;
+  max-width: 80%;
+}
+
+.hidden {
+  display: none !important;
+}
+
+#success-message {
+  background-color: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+  padding: 12px;
+  border-radius: 5px;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+.modal-box {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  border: 2px solid #310021;
+  max-width: 400px;
+  width: 90%;
+  text-align: center;
+}
+

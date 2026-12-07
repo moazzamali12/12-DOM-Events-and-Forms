@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<title>Intern Registration Form-Moazzam</title>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+		<link rel="stylesheet" href="./style.css">
+		<script type="module" src="./app.js"></script>
+	</head>
+
+	<body>
+		<section id="card">
+  <h2>Title</h2>
+  <p>Hello <strong>world</strong></p>
+</section>
+
+		<nav class="top-nav">
+			<span>Bloomrix Careers</span>
+			<a href="#registration-form" class="nav-link">Apply Now</a>
+		</nav>
+		<header>
+			<h1>Intern Registration Form-Moazzam Ali</h1>
+			<p class="header-intro">
+				Bloomrix is hiring "Software Developer Interns". This is a 4 months autumn
+				internship program. Interns will be able to get hands on experience on
+				real projects and enhance their skills and knowledge under the experience
+				mentorships of senior developers. Interns are requested to read the terms
+				and conditions and then fill the registration form. The last deadline for
+				registration is 30th Nov, 2026. So Hurry up!. Don't lose this opportunity.
+			</p>
+			<div class="header-botom-line"></div>
+		</header>
+		
+		<main>
+			<section class="program-card">
+
+				<span class="status-badge">Applications Open
+					<span class="green-dot"></span>
+					<span class="white-dot"></span>
+				</span>
+				<h2>Program Overview</h2>
+				<p>Duration: 4 Months (Autumn) | Role: Software Developer Intern</p>
+				<!----------- Tabs section------------------------------------------->
+				<section class="tabs-section">
+					<h2>Program Information</h2>
+
+					<!-- Tab Buttons -->
+					<div class="tab-buttons" id="info-tabs">
+						<button type="button" class="tab-btn active" data-tab="eligibility">Eligibility</button>
+						<button type="button" class="tab-btn" data-tab="perks">Stipend & Perks</button>
+						<button type="button" class="tab-btn" data-tab="process">Selection Process</button>
+					</div>
+
+					<!-- Tab Content Panels -->
+					<div class="tab-content" id="eligibility">
+						<p>Open to current university students (BSCS, BSSE, or related fields) aged 18 and above with basic HTML, CSS, and JavaScript knowledge.</p>
+					</div>
+
+					<div class="tab-content hidden" id="perks">
+						<p>Monthly stipend, 1-on-1 mentorship from senior engineers, completion certificate, and a chance for full-time placement.</p>
+					</div>
+
+					<div class="tab-content hidden" id="process">
+						<p>1. Online Registration → 2. Short Technical Assessment → 3. Online Interview → 4. Offer Letter within 5 working days.</p>
+					</div>
+				</section>
+
+  		</section>
+
+			<section class="two-col-section clear-fix" aria-label="Program Highlights and Eligibility">
+				<div class="col-box">
+					<h3>What You Will Build</h3>
+					<p>
+						Contribute to live web features, practice clean Git workflows, and ship
+						real components with guidance from senior engineers.
+					</p>
+				</div>
+
+				<div class="col-box">
+					<h3>Who Should Apply</h3>
+					<p>
+						Students and recent graduates with foundational HTML, CSS, and JavaScript
+						skills ready to commit to a 4-month autumn schedule.
+					</p>
+				</div>
+			</section>
+		</main>
+
+		<form action="#" method="POST" id="registration-form" novalidate>
+				<h2>Registration Form</h2>
+
+				<!---------------------Personal Information Section---------------------->
+				<fieldset id="personal-info-sec">
+					<legend>Personal Information</legend>
+					<label for="full-name">Full Name</label>
+					<input
+						type="text"
+						id="full-name"
+						name="full_name"
+						placeholder="Your name"
+						autocomplete="name"
+						size="30"
+						required/>
+					<span id="name-error"></span>
+
+					<label for="email">Email</label>
+					<input
+						type="email"
+						id="email"
+						name="email"
+						placeholder="example@email.com"
+						autocomplete="email"
+						required/>
+					<span id="email-error"></span>
+
+					<label for="password">Password</label>
+					<input type="password" id="password" name="password" />
+					<span id="password-error"></span>
+					<span id="password-strength"></span>
+
+					<label for="phone">Phone No</label>
+					<input
+						type="tel"
+						id="phone"
+						name="phone"
+						placeholder="xxxx-xxxxxxx"
+						autocomplete="tel"
+						required
+						title="Format: 03xx-xxxxxxx"
+						pattern="03[0-9]{2}-[0-9]{7}"/>
+					<span id="phone-error"></span>
+
+
+					<label for="dob">Date of Birth</label>
+					<input type="date" id="dob" name="dob" />
+					<span id="dob-error"></span>
+
+				</fieldset>
+
+<!---------------------Skills & Portfolio Section---------------------->
+				<fieldset id="skills-sec">
+					<legend>Skills & Portfolio</legend>
+
+					<label for="portfolio-link">Portfolio Link</label>
+					<input
+						type="url"
+						id="portfolio-link"
+						name="portfolio_link"
+						placeholder="https://www.portfolio.com"/>
+					<span id="portfolio-error"></span>
+
+					<label for="skills-range">Skills Range</label>
+					<input
+						type="range"
+						id="skills-range"
+						name="skills_range"
+						min="0"
+						max="100"
+						step="5"
+						value="40"/>
+
+					<div class="checkbox-div">
+						<p>Select your skills(at least 2):</p>
+						<label for="skill-html">HTML</label>
+						<input type="checkbox" id="skill-html" name="skills" value="HTML" />
+
+						<label for="skill-css">CSS</label>
+						<input type="checkbox" id="skill-css" name="skills" value="CSS"/>
+
+						<label for="skill-js">JavaScript</label>
+						<input type="checkbox" id="skill-js" name="skills" value="Javascript" />
+
+						<label for="skill-react">React</label>
+						<input
+							type="checkbox"
+							id="skill-react"
+							name="skills"
+							value="React"/>
+					</div>	
+					<span id="skills-error"></span>
+
+					<p>Selected Skills:</p>
+					<ul id="selected-skills-list"></ul>
+
+					<label for="resume">Upload Resume</label>
+					<input
+						type="file"s
+						id="resume"
+						name="resume"
+						accept=".pdf"
+						required/>
+					<span id="resume-error"></span>
+				</fieldset>
+<!---------------------Position & Terms Section---------------------->			
+				<fieldset id="terms-sec">
+
+					<legend>Position & Terms</legend>
+						<label for="position">Select your position</label>
+						<select id="position" name="position">
+							<option value="">-- Select a Position --</option>
+							<optgroup label="Software Development">
+								<option value="frontend-intern">Frontend Development Intern</option>
+								<option value="backend-intern">Backend Development Intern</option>
+								<option value="fullstack-intern">
+									FullStack Development Intern
+								</option>
+							</optgroup>
+
+							<optgroup label="Design & Marketing">
+								<option value="ui/ux-intern">UI/UX Design Intern</option>
+								<option value="marketing-intern">Digital Marketing Intern</option>
+							</optgroup></select>
+							<span id="position-error"></span>
+
+						<label for="milestone">Current Academic Milestone</label>
+						<select id="milestone" name="academic_milestone">
+							<option value="">-- Select Current Milestone --</option>
+							<optgroup label="Select Your Current Milestone">
+								<option value="undergrad-early">1st/2nd year student</option>
+								<option value="undergrad-junior">3rd year student</option>
+								<option value="undergrad-senior">Final year student</option>
+								<option value="graduate">Graduate</option>
+							</optgroup></select>
+							<span id="milestone-error"></span>
+
+						<label for="intro">Short intro</label>
+						<textarea
+							id="intro"
+							name="intro"
+							placeholder="Write your brief introduction."
+							rows="5"
+							cols="45"
+							maxlength="200"
+						></textarea>
+						<span id="intro-counter">0 / 200 characters</span>
+						<span id="intro-error"></span>
+						
+						<div>
+							<button type="submit" value="submit" class="submit-btn btn" disabled>Submit</button>
+							<button type="reset" value="reset" class="reset-btn btn">Reset</button>
+						</div>
+						
+
+				</fieldset>
+				
+				
+			
+		</form>
+		<div id="success-message" class="hidden">
+			Registration submitted successfully! We will contact you soon.
+		</div>
+
+		<!-- Confirmation Modal (Hidden by default) -->
+		<div id="confirm-modal" class="modal-overlay hidden">
+			<div class="modal-box">
+				<h3>Confirm Your Registration</h3>
+				<p id="modal-summary"></p>
+				<button type="button" id="confirm-yes-btn" class="btn submit-btn">Yes, Submit</button>
+				<button type="button" id="confirm-cancel-btn" class="btn">Cancel</button>
+			</div>
+		</div>
+		
+		<!------------------------InternShip Course Table-------------------->
+		<section>
+			<h2>Internship Tracks Summary</h2>
+
+			<div class="table-div">
+					<table>
+					<caption>
+						Internship Courses Details
+					</caption>
+					<colgroup>
+						<col span="3" />
+					</colgroup>
+					<thead>
+						<tr id="table-headings">
+							<th>Feature</th>
+							<th>Frontend Development Path</th>
+							<th>Backend Development Path</th>
+						</tr>
+					</thead>
+
+					<tbody>
+						<tr>
+							<th>Stack</th>
+							<td>React</td>
+							<td>Laravel, PHP</td>
+						</tr>
+
+						<tr>
+							<th>Primary Focus</th>
+							<td>User Interface and Experience</td>
+							<td>Server Logic & Database</td>
+						</tr>
+
+						<tr>
+							<th>Key Tasks</th>
+							<td>Building components, styling layouts</td>
+							<td>Writing server endpoints, managing data</td>
+						</tr>
+
+						<tr>
+							<th>Tools</th>
+							<td>JSX Hooks, React Router</td>
+							<td>Rest APIs, Strapi Headless CMS</td>
+						</tr>
+					</tbody>
+
+					<tfoot>
+						<tr>
+							<th>Duration</th>
+							<td>4 Months</td>
+							<td>4 Months</td>
+						</tr>
+					</tfoot>
+				</table>
+
+			</div>
+		</section>
+
+		<footer>
+
+			<div class="home-icon-box">
+				<a href="#" aria-label="Back to Top">
+					<img src="./home.png" alt="home icon" class="home-icon">
+				</a>
+				
+			</div>
+			
+		</footer>
+	</body>
+</html>
